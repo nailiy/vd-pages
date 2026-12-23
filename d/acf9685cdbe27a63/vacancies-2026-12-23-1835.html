@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Дайджест вакансий — 2026-12-23 18:35 МСК</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root {
+    --bg: #0f172a; --card: #1e293b; --border: #334155;
+    --text: #f1f5f9; --muted: #94a3b8; --link: #38bdf8; --hover: #26354d;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f8fafc; --card: #ffffff; --border: #e2e8f0;
+      --text: #0f172a; --muted: #64748b; --link: #0284c7; --hover: #f1f5f9;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 12px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%; }
+  .wrap { max-width: 1160px; margin: 0 auto; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px; margin-bottom: 12px; }
+  h1 { margin: 0; font-size: 18px; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+  .pill { border: 1px solid var(--border); background: var(--card); color: var(--text); padding: 7px 12px; border-radius: 999px; font-size: 13px; cursor: pointer; touch-action: manipulation; }
+  .pill.active { background: #0284c7; border-color: #0284c7; color: #fff; font-weight: 600; }
+  select, input[type="search"] { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 9px 11px; font-size: 15px; }
+  select { max-width: 100%; }
+  input[type="search"] { flex: 1; min-width: 180px; }
+  .table-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th { text-align: left; padding: 10px 10px; border-bottom: 1px solid var(--border); color: var(--muted); font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .03em; position: sticky; top: 0; background: var(--card); white-space: nowrap; }
+  td { padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: var(--hover); }
+  td.num { color: var(--muted); width: 32px; text-align: right; }
+  td.comp { font-weight: 600; min-width: 120px; max-width: 220px; }
+  .src-tag { font-size: 11px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+  td.title { min-width: 180px; }
+  td.title a { color: var(--link); text-decoration: none; font-weight: 500; }
+  td.title a:hover { text-decoration: underline; }
+  td.loc { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .badge { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 600; white-space: nowrap; }
+  .b-hr { background: rgba(16,185,129,.18); color: #10b981; }
+  .b-mkt { background: rgba(56,189,248,.18); color: #38bdf8; }
+  .b-pm { background: rgba(168,85,247,.18); color: #a855f7; }
+  .b-pm2 { background: rgba(148,163,184,.2); color: #94a3b8; }
+  .b-hhrec { background: rgba(244,114,182,.18); color: #f472b6; }
+  .b-repost { background: rgba(245,158,11,.18); color: #f59e0b; margin-left: 4px; font-size: 11px; }
+  .warn { margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: rgba(245,158,11,.15); color: #f59e0b; font-size: 12.5px; }
+  .hidden { display: none; }
+  @media (max-width: 640px) {
+    body { padding: 10px; }
+    select, input[type="search"] { width: 100%; }
+    td.num, th.num { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Дайджест вакансий — 2026-12-23 18:35 МСК</h1>
+    <div class="meta">Показано: <strong id="visCount">27</strong> из 27</div>
+  </header>
+  <div class="controls">
+    <div class="pills" id="bucketPills"><button class="pill active" data-bucket="">Все (27)</button><button class="pill" data-bucket="Digital / Маркетинг и коммуникации">Маркетинг (5)</button><button class="pill" data-bucket="Project Manager (маркетинг / digital / HR / ивенты)">PM профиль (1)</button><button class="pill" data-bucket="Рекомендации HH под резюме">HH для вас (21)</button></div>
+    <select id="srcFilter"><option value="">Все площадки</option><option value="HH">HH (6)</option><option value="HH (рекомендации)">HH (рекомендации) (21)</option></select>
+    <input type="search" id="qFilter" placeholder="Поиск по названию, компании или «переопубликована»...">
+  </div>
+  <div class="table-box">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>Направление</th>
+          <th>Вакансия</th>
+          <th>Компания</th>
+          <th>Город / Формат</th>
+        </tr>
+      </thead>
+      <tbody id="tbody">
+        <tr data-source="HH" data-bucket="Digital / Маркетинг и коммуникации" data-repost="0"><td class="num">1</td><td><span class="badge b-mkt">Маркетинг</span></td><td class="title"><a href="https://hh.ru/vacancy/141056343" target="_blank" rel="noopener">Директор по маркетингу и рекламе (CMO / PR &amp; Marketing Director)</a></td><td class="comp">ASPACE<div class="src-tag">HH</div></td><td class="loc">Москва • Офис</td></tr><tr data-source="HH" data-bucket="Digital / Маркетинг и коммуникации" data-repost="0"><td class="num">2</td><td><span class="badge b-mkt">Маркетинг</span></td><td class="title"><a href="https://hh.ru/vacancy/141054254" target="_blank" rel="noopener">Маркетолог розничных продуктов</a></td><td class="comp">билайн<div class="src-tag">HH</div></td><td class="loc">Москва • Гибрид</td></tr><tr data-source="HH" data-bucket="Digital / Маркетинг и коммуникации" data-repost="0"><td class="num">3</td><td><span class="badge b-mkt">Маркетинг</span></td><td class="title"><a href="https://hh.ru/vacancy/140630489" target="_blank" rel="noopener">Event-менеджер</a></td><td class="comp">Креативное агентство Дада<div class="src-tag">HH</div></td><td class="loc">Москва • Офис, Гибрид</td></tr><tr data-source="HH" data-bucket="Digital / Маркетинг и коммуникации" data-repost="0"><td class="num">4</td><td><span class="badge b-mkt">Маркетинг</span></td><td class="title"><a href="https://hh.ru/vacancy/139789258" target="_blank" rel="noopener">Бренд менеджер (Спортивная обувь Demix)</a></td><td class="comp">Спортмастер<div class="src-tag">HH</div></td><td class="loc">Москва • Гибрид</td></tr><tr data-source="HH" data-bucket="Digital / Маркетинг и коммуникации" data-repost="0"><td class="num">5</td><td><span class="badge b-mkt">Маркетинг</span></td><td class="title"><a href="https://hh.ru/vacancy/139018013" target="_blank" rel="noopener">Менеджер по сервисному маркетингу</a></td><td class="comp">ЭСТЕО РУС<div class="src-tag">HH</div></td><td class="loc">Москва • Офис</td></tr><tr data-source="HH" data-bucket="Project Manager (маркетинг / digital / HR / ивенты)" data-repost="0"><td class="num">6</td><td><span class="badge b-pm">PM профиль</span></td><td class="title"><a href="https://hh.ru/vacancy/141057349" target="_blank" rel="noopener">SMM Project manager (в агентство)</a></td><td class="comp">PENA<div class="src-tag">HH</div></td><td class="loc">Брянск • Удалённо</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">7</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/133572124" target="_blank" rel="noopener">Специалист по контенту канала электронной коммерции</a></td><td class="comp">Abbott Laboratories<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Гибрид</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">8</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140087380" target="_blank" rel="noopener">Специалист по digital-маркетингу</a></td><td class="comp">EKONIKA<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Офис</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">9</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140407415" target="_blank" rel="noopener">CRM-менеджер в FMCG сфере (B2C)</a></td><td class="comp">EMAILMATRIX<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Удалённо</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">10</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/139888064" target="_blank" rel="noopener">Retention Manager / CRM-менеджер (iGaming)</a></td><td class="comp">KOLDEXI LTD<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Удалённо</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">11</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/141057953" target="_blank" rel="noopener">Менеджер по адаптации</a></td><td class="comp">Ozon<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Офис</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">12</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/138908448" target="_blank" rel="noopener">Media manager</a></td><td class="comp">RUTUBE<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Офис, Гибрид</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">13</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/141057078" target="_blank" rel="noopener">Специалист по контекстной рекламе</a></td><td class="comp">Альфа-Селлер Технологии<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Гибрид</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">14</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/141055577" target="_blank" rel="noopener">Менеджер по развитию канала интернет-торговли / Digital Commerce Manager</a></td><td class="comp">Арнест ЮниРусь<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Офис</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">15</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140158288" target="_blank" rel="noopener">Таргетолог</a></td><td class="comp">АСТ, издательская группа<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Офис, Гибрид</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">16</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140619113" target="_blank" rel="noopener">Контент-маркетолог B2B</a></td><td class="comp">Астерра<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Удалённо</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">17</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/141054285" target="_blank" rel="noopener">HR-менеджер (точечный подбор)</a></td><td class="comp">ВсеИнструменты.ру<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Гибрид</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">18</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/141054865" target="_blank" rel="noopener">HR-менеджер (внешний HR сервис)</a></td><td class="comp">Звезда-СБ<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Екатеринбург • Удалённо, Гибрид</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">19</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140461037" target="_blank" rel="noopener">Специалист по маркетинговым коммуникациям (В2В)</a></td><td class="comp">Зебра Корпоративная Отчетность<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Удалённо</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">20</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140624546" target="_blank" rel="noopener">Маркетолог</a></td><td class="comp">Индустриальный парк Пушкинский<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Офис, Гибрид</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">21</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140090612" target="_blank" rel="noopener">Менеджер по маркетингу и рекламе</a></td><td class="comp">Квантум<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Офис</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">22</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140267547" target="_blank" rel="noopener">Маркетолог B2B в IT (Edtech)</a></td><td class="comp">Мой Класс<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Самара • Удалённо</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">23</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/139014331" target="_blank" rel="noopener">Продуктовый маркетолог</a></td><td class="comp">Московский инновационный кластер<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Офис</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">24</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140461743" target="_blank" rel="noopener">CRM-маркетолог</a></td><td class="comp">Онлайн Фитнес<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Удалённо</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">25</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/139890249" target="_blank" rel="noopener">Маркетолог банковских продуктов</a></td><td class="comp">Синтез<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Удалённо</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">26</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/141055157" target="_blank" rel="noopener">CRM-маркетолог</a></td><td class="comp">Технопарк<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Офис</td></tr><tr data-source="HH (рекомендации)" data-bucket="Рекомендации HH под резюме" data-repost="0"><td class="num">27</td><td><span class="badge b-hhrec">HH для вас</span></td><td class="title"><a href="https://hh.ru/vacancy/140994182" target="_blank" rel="noopener">Маркетолог</a></td><td class="comp">ФитнесМания, Спортивный клуб<div class="src-tag">HH (рекомендации)</div></td><td class="loc">Москва • Удалённо, Гибрид</td></tr>
+      </tbody>
+    </table>
+  </div>
+  
+</div>
+<script>
+  if (window.Telegram && window.Telegram.WebApp) {
+    window.Telegram.WebApp.ready();
+    window.Telegram.WebApp.expand();
+  }
+  let curBucket = "";
+  const pills = document.querySelectorAll("#bucketPills .pill");
+  const srcEl = document.getElementById("srcFilter");
+  const qEl = document.getElementById("qFilter");
+  const rows = Array.from(document.querySelectorAll("#tbody tr"));
+  const visCount = document.getElementById("visCount");
+
+  function applyFilters() {
+    const src = srcEl.value;
+    const q = qEl.value.trim().toLowerCase();
+    let n = 0;
+    for (const r of rows) {
+      const okB = !curBucket || r.dataset.bucket === curBucket;
+      const okS = !src || r.dataset.source === src;
+      const okQ = !q || r.textContent.toLowerCase().includes(q);
+      const show = okB && okS && okQ;
+      r.classList.toggle("hidden", !show);
+      if (show) { n++; const num = r.querySelector(".num"); if (num) num.textContent = n; }
+    }
+    visCount.textContent = n;
+  }
+
+  pills.forEach(p => p.addEventListener("click", () => {
+    pills.forEach(x => x.classList.remove("active"));
+    p.classList.add("active");
+    curBucket = p.dataset.bucket;
+    applyFilters();
+  }));
+  srcEl.addEventListener("change", applyFilters);
+  qEl.addEventListener("input", applyFilters);
+</script>
+</body>
+</html>
